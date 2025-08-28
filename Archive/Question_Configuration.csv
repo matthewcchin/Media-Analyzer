@@ -1,0 +1,22 @@
+field_name,role,question,source,status,Media types,Priority
+Orientation,You are a marketing analyst classifying ad features.,What is the 'Orientation' in this ad? Choose from the following options: Problem; Solution,Transcription,new,Video; Image,2
+Color,You are a marketing analyst classifying ad features.,What is the 'Color' in this ad? Choose from the following options: Nature; Mono; Bold; Neutral; Soft; Warm,Video Stills,new,Video; Image,4
+Promotion_Type,You are a marketing analyst classifying ad features.,Which 'Promotion Type' does this ad have? Choose from the following options: Limited Time only; Buy-one-get; Discount Price; Free Service or Gift; Contest; Bundling Promo; Loyalty Offer; Free Trial or Sample; Financing,Transcription/Video Stills,new,Video; Image,1
+Promo_Text,You are a marketing analyst classifying ad features.,What is the 'Promo Text' in this ad? Answer it with: (String with length <100),Transcription/Video Stills,new,Video; Image,4
+Promotion,You are a marketing analyst classifying ad features.,Does this ad have 'Promotion'? Choose from the following options: Yes; No,Transcription/Video Stills,new,Video; Image,1
+Marketing_Emphasis,You are a marketing analyst classifying ad features.,What is the 'Marketing Emphasis' of this ad? Choose from the following options: Urgency; Quality; Guarentees; Differentiation; Innovation; Personalization; Emotional Appeal; Scarcity; Value; Credibility; Convenience,Transcription,new,Video; Image,1
+Proof_Point_Type,You are a marketing analyst classifying ad features.,What is the 'Proof Point Type' of this ad? Choose from the following options: None; Customers served; Revenue Generated; Customer Ratings; Awards; Endorsements; Years in business; Customer Retention; Certifications; Market Share; Other Metric; Educational; Lifestyle; Brand-focused,Transcription,new,Video; Image,1
+Proof_Point_Text,You are a marketing analyst classifying ad features.,What is the 'Proof Point Text' in this ad? Choose from the following options: (String with length <100),Transcription,new,Video; Image,1
+Areas_Served,You are a marketing analyst classifying ad features.,Which 'Areas Served' in this ad? Answer it with: (Zip Code),Video Stills,new,Video; Image,4
+Voiceover_Style,You are a marketing analyst classifying ad features.,"What is the 'Voiceover Style' of this ad? Choose from the following options: Professional, humorous, conversational",Transcription,new,Video,3
+Testimonial_Presence,You are a marketing analyst classifying ad features.,Does this ad have 'Testimonial Presence'? Answer it with: Yes; No,Transcription/Video Stills,new,Video; Image,4
+Before/After,You are a marketing analyst classifying ad features.,Is this ad'Before/After'? Choose from the following options: Yes; No,Video Stills,new,Video; Image,3
+Repetition_of_CTA_or_Brand,You are a marketing analyst classifying ad features.,Is the ad repeating CTA or Brand? Choose from the following options: Yes; No,Transcription/Video Stills,new,Video,3
+Animated,You are a marketing analyst classifying ad features.,Is this ad Animated? Choose from the following options: Yes; No,Video Stills,new,Video,2
+Image_Energy,You are a marketing analyst classifying ad features.,What is the 'Image Energy' of this ad? Answer the question with: (Whole number),Video Stills,new,Video; Image,4
+Image_Safety,You are a marketing analyst classifying ad features.,What is the 'Image Safety' of this ad? Answer the question with: (Whole number),Video Stills,new,Video; Image,4
+Attractiveness,You are a marketing analyst classifying ad features.,What is the 'Attractiveness' of this ad? Answer it with: (Whole number),Video Stills,new,Video; Image,3
+Contact_Info_Duration,You are a marketing analyst classifying ad features.,What is the 'Contact Info Duration' of this ad? Answer the question with: (Whole number),Video Stills,new,Video,2
+Contact_Info_Appears,You are a marketing analyst classifying ad features.,What is the 'Contact Info of this ad? Answer it with: (Whole number),Video Stills,new,Video,2
+Offer_Appears,You are a marketing analyst classifying ad features.,What is the 'Offer' of this ad? Answer it with: (Whole number),Video Stills,new,Video,2
+Call_to_Action,You are a marketing analyst classifying ad features.,What is the 'Contact type' of this ad? Choose from the following options: Visit website; Dial toll-free number; Scan QR Code,Transcription/Video Stills,new,Video; Image,1
